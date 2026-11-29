@@ -66,6 +66,7 @@ Added with Facelift:
 - [JClones CA2A Facelift](https://github.com/heavywateraudio/JClones-Facelift/blob/master/JClones_CA2A_Facelift.md): a leveling compressor, with a new face, meters and keyboard keys.
 - [JClones Phoenix Facelift](https://github.com/heavywateraudio/JClones-Facelift/blob/master/JClones_Phoenix_Facelift.md): tape saturation, with a new face, meters and keyboard keys.
 - [JClones L2 Facelift](https://github.com/heavywateraudio/JClones-Facelift/blob/master/JClones_L2_Facelift.md): a brickwall limiter, with a new face, an Attenuation meter and keyboard keys.
+- [Stillwell 1175 Facelift](https://github.com/heavywateraudio/1175-facelift): a fast attack compressor by Thomas Scott Stillwell, with a new face, a gain reduction meter and keyboard keys.
 
 ## Download
 
