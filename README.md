@@ -74,10 +74,10 @@ Added with Facelift:
 
 | System | Version | File |
 | --- | --- | --- |
-| Windows 10 or 11, 64-bit | [1.1.005](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.1.005) | `Facelift-1.1.005-windows-setup.exe` |
-| Mac with an Apple chip, macOS 15 or later | [1.1.007](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.1.007-mac) | `Facelift-1.1.007-mac-arm64.dmg` |
-| Mac with an Intel chip, macOS 15 or later | [1.1.007](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.1.007-mac) | `Facelift-1.1.007-mac-x64.dmg` |
-| Linux, 64-bit | [1.1.005](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.1.005) | `Facelift-1.1.005-linux-x64.run` |
+| Windows 10 or 11, 64-bit | [1.2.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.2.00) | `Facelift-1.2.00-windows-setup.exe` |
+| Mac with an Apple chip, macOS 15 or later | [1.2.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.2.00) | `Facelift-1.2.00-mac-arm64.dmg` |
+| Mac with an Intel chip, macOS 15 or later | [1.2.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.2.00) | `Facelift-1.2.00-mac-x64.dmg` |
+| Linux, 64-bit | [1.2.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.2.00) | `Facelift-1.2.00-linux-x64.run` |
 
 Step-by-step install guide: [heavywateraudio.com/facelift/install](https://heavywateraudio.com/facelift/install/)
 
