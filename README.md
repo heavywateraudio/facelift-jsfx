@@ -74,15 +74,15 @@ Added with Facelift:
 
 | System | Version | File |
 | --- | --- | --- |
-| Windows 10 or 11, 64-bit | [1.2.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.2.00) | `Facelift-1.2.00-windows-setup.exe` |
-| Mac with an Apple chip, macOS 15 or later | [1.2.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.2.00) | `Facelift-1.2.00-mac-arm64.dmg` |
-| Mac with an Intel chip, macOS 15 or later | [1.2.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.2.00) | `Facelift-1.2.00-mac-x64.dmg` |
-| Linux, 64-bit | [1.2.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.2.00) | `Facelift-1.2.00-linux-x64.run` |
+| Windows 10 or 11, 64-bit | [1.3.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.3.00) | `Facelift-1.3.00-windows-setup.exe` |
+| Mac with an Apple chip, macOS 15 or later | [1.3.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.3.00) | `Facelift-1.3.00-mac-arm64.dmg` |
+| Mac with an Intel chip, macOS 15 or later | [1.3.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.3.00) | `Facelift-1.3.00-mac-x64.dmg` |
+| Linux, 64-bit | [1.3.00](https://github.com/heavywateraudio/facelift-jsfx/releases/tag/v1.3.00) | `Facelift-1.3.00-linux-x64.run` |
 
 Step-by-step install guide: [heavywateraudio.com/facelift/install](https://heavywateraudio.com/facelift/install/)
 
 Use it for your own projects, forever.
-No internet connection is needed.
+It works offline. Its only internet use is a check for a newer version when it starts, which you can turn off in **Settings**.
 
 ## Runs on
 
@@ -93,6 +93,7 @@ No internet connection is needed.
 ## Updates and bug reports
 
 - New versions are posted on the [releases page](https://github.com/heavywateraudio/facelift-jsfx/releases).
+- Facelift tells you when a new version is out. **Help > Check for updates** checks at once.
 - **Help > Generate bug report** makes a `bug-report.txt`.
 
 ## How it was built
